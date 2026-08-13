@@ -6,10 +6,10 @@ I'm a **B.Tech Information Technology student at PICT** passionate about buildin
 
 * 🔭 Currently working on **Full-Stack Web Development & AI/ML projects**
 * 🌱 Currently learning **React, Node.js, Express.js, MongoDB & Machine Learning**
-* 💻 Solved **150+ problems on LeetCode**
+* 💻 Solved **300+ problems on LeetCode**
 * 🧠 Strong interest in **DSA, Web Development, AI/ML & Software Engineering**
 * 👯 Open to collaborating on interesting **web, AI and open-source projects**
-* 🎯 Goal: **Internship → Strong Software Engineering Career**
+* 🎯 Goal: ** Strong Software Engineering Career **
 
 ## 🛠️ Tech Stack
 
